@@ -1,2 +1,8 @@
-# SC_302_Documentacion_JN_Andres
-Laboratorio Github
+# SC\_302\_Documentacion\_JN\_Andres
+
+Laboratorio GitHub
+
+
+
+Está es mi primera práctica con GitHub.
+
